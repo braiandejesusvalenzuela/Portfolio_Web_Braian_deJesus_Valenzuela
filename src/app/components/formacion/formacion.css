@@ -529,3 +529,15 @@
     }
 }
  
+/* ---------- UNA SOLA TARJETA: centrada ---------- */
+
+.formacion-grid {
+    grid-template-columns: minmax(0, 560px);
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .formacion-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
