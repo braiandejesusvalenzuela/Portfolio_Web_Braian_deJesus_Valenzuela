@@ -310,7 +310,7 @@ export class LanguageService {
           'Certificación oficial emitida por IBM tras completar los laboratorios prácticos en entorno Mainframe z/OS, administración de Data Sets, JCL, scripting en USS, REXX, Python/ZOAU y Zowe CLI.',
 
         ibmAdvancedDescripcion:
-          'Actualmente completando los desafíos prácticos avanzados de programación en COBOL, consultas SQL en Db2 y procesamiento transaccional en z/OS.'
+          'Actualmente completando los desafíos prácticos avanzados en entorno Mainframe z/OS: programación en COBOL (JSON/HTML), gestión de archivos VSAM con IDCAMS, Assembler (HLASM), Java en z/OS Liberty y automatización con Zowe CLI.'
       
       },
 
@@ -533,7 +533,7 @@ export class LanguageService {
           'Official certification issued by IBM after completing hands-on labs in a z/OS Mainframe environment, Data Set administration, JCL, USS scripting, REXX, Python/ZOAU and Zowe CLI.',
 
         ibmAdvancedDescripcion:
-          'Currently completing advanced hands-on challenges in COBOL programming, Db2 SQL queries and transactional processing on z/OS.'
+          'Currently completing advanced hands-on challenges in an IBM Z (z/OS) environment: COBOL programming (JSON/HTML), VSAM data management with IDCAMS, Assembler (HLASM), Java on z/OS Liberty, and Zowe CLI automation.'
       
       },
 
