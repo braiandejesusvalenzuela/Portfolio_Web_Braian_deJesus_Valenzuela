@@ -244,7 +244,7 @@ export class LanguageService {
 
         frontend: 'Frontend',
         backend: 'Backend',
-        frameworks: 'Sistemas empresariales (erp)',
+        frameworks: 'MAINFRAME / IBM Z',
         basesDatos: 'Bases de Datos',
         metodologias: 'Gestión de Proyectos',
         desarrollo: 'Entornos'
@@ -476,7 +476,7 @@ export class LanguageService {
 
         frontend: 'Frontend',
         backend: 'Backend',
-        frameworks: 'Enterprise Systems',
+        frameworks: 'MAINFRAME / IBM Z',
         basesDatos: 'Databases',
         metodologias: 'Project Management',
         desarrollo: 'Enviroments'
