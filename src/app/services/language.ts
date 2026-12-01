@@ -85,7 +85,10 @@ interface Translation {
     profesionales: string;
     profesionalesDescripcion: string;
     proximamente: string;
+    ibmConceptsDescripcion: string;
+    ibmAdvancedDescripcion: string;
   };
+
 
   sobreMi: {
     titulo: string;
@@ -266,7 +269,7 @@ export class LanguageService {
         presente: 'Presente',
 
         segundoAnio:
-          '2.º año de la carrera.',
+          'Último año de la carrera (1.º y 2.º año aprobados).',
 
         cursos:
           'Cursos de formación profesional',
@@ -300,7 +303,15 @@ export class LanguageService {
         profesionalesDescripcion:
           'Actualmente me encuentro realizando cursos de formación profesional orientados a ampliar y fortalecer mis conocimientos en tecnología.',
 
-        proximamente: 'Próximamente'
+        proximamente: 'Próximamente',
+        
+
+        ibmConceptsDescripcion:
+          'Certificación oficial emitida por IBM tras completar los laboratorios prácticos en entorno Mainframe z/OS, administración de Data Sets, JCL, scripting en USS, REXX, Python/ZOAU y Zowe CLI.',
+
+        ibmAdvancedDescripcion:
+          'Actualmente completando los desafíos prácticos avanzados de programación en COBOL, consultas SQL en Db2 y procesamiento transaccional en z/OS.'
+      
       },
 
 
@@ -486,7 +497,7 @@ export class LanguageService {
         presente: 'Present',
 
         segundoAnio:
-          '2nd year of the program.',
+          'Final year of the degree program (1st and 2nd years completed).',
 
         cursos:
           'Professional training courses',
@@ -516,7 +527,14 @@ export class LanguageService {
         profesionalesDescripcion:
           'I am currently taking professional training courses aimed at expanding and strengthening my knowledge in technology.',
 
-        proximamente: 'Coming soon'
+        proximamente: 'Coming soon',
+
+        ibmConceptsDescripcion:
+          'Official certification issued by IBM after completing hands-on labs in a z/OS Mainframe environment, Data Set administration, JCL, USS scripting, REXX, Python/ZOAU and Zowe CLI.',
+
+        ibmAdvancedDescripcion:
+          'Currently completing advanced hands-on challenges in COBOL programming, Db2 SQL queries and transactional processing on z/OS.'
+      
       },
 
 

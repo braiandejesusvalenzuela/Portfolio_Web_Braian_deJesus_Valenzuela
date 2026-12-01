@@ -26,98 +26,135 @@
         </div>
 
 
-<div class="certificaciones-grid">
+        <!-- TARJETAS -->
 
-    <article class="certificacion-card">
+        <div class="certificaciones-grid">
 
-        <span class="certificacion-etiqueta">
-            {{ textos.obtenida }}
-        </span>
+            <!-- 1 · IBM Z XPLORE - CONCEPTS -->
+            <article class="certificacion-card">
 
-        <div class="certificacion-contenido">
+                <span class="certificacion-etiqueta">
+                    {{ textos.obtenida }}
+                </span>
 
-            <h3>
-                UTN
-            </h3>
+                <div class="certificacion-contenido">
 
-            <h4>
-                {{ textos.office }}
-            </h4>
+                    <h3>IBM</h3>
 
-            <p>
-                {{ textos.officeDescripcion }}
-            </p>
+                    <h4>IBM Z Xplore - Concepts</h4>
 
-            <button
-                type="button"
-                class="certificacion-btn"
-                (click)="abrirCertificado()">
+                    <p>{{ descripciones.concepts }}</p>
 
-                {{ textos.verCertificado }}
+                    <button
+                        type="button"
+                        class="certificacion-btn"
+                        (click)="abrirCertificado('ibm')">
 
-            </button>
+                        {{ textos.verCertificado }}
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 2 · IBM Z XPLORE - ADVANCED -->
+            <article class="certificacion-card certificacion-futura">
+
+                <span class="certificacion-etiqueta">
+                    {{ textos.preparacion }}
+                </span>
+
+                <div class="certificacion-contenido">
+
+                    <h3>IBM</h3>
+
+                    <h4>IBM Z Xplore - Advanced (COBOL &amp; Db2)</h4>
+
+                    <p>{{ descripciones.advanced }}</p>
+
+                    <span class="certificacion-estado">
+                        {{ textos.proximamente }}
+                    </span>
+
+                </div>
+
+            </article>
+
+
+            <!-- 3 · UTN OFFICE BÁSICO -->
+            <article class="certificacion-card">
+
+                <span class="certificacion-etiqueta">
+                    {{ textos.obtenida }}
+                </span>
+
+                <div class="certificacion-contenido">
+
+                    <h3>UTN</h3>
+
+                    <h4>{{ textos.office }}</h4>
+
+                    <p>{{ textos.officeDescripcion }}</p>
+
+                    <button
+                        type="button"
+                        class="certificacion-btn"
+                        (click)="abrirCertificado('utn')">
+
+                        {{ textos.verCertificado }}
+
+                    </button>
+
+                </div>
+
+            </article>
 
         </div>
 
-    </article>
 
+        <!-- VISOR DEL CERTIFICADO -->
 
-    <article class="certificacion-card certificacion-futura">
+        <div
+            class="certificado-modal"
+            [class.activo]="certificadoAbierto"
+            (click)="cerrarCertificado()">
 
-        <span class="certificacion-etiqueta">
-            {{ textos.preparacion }}
-        </span>
+            <div
+                class="certificado-modal-contenido"
+                (click)="$event.stopPropagation()">
 
-        <div class="certificacion-contenido">
+                <button
+                    type="button"
+                    class="certificado-cerrar"
+                    (click)="cerrarCertificado()"
+                    aria-label="Cerrar certificado">
 
-            <h3>
-                Udemy
-            </h3>
+                    &times;
 
-            <h4>
-                {{ textos.profesionales }}
-            </h4>
+                </button>
 
-            <p>
-                {{ textos.profesionalesDescripcion }}
-            </p>
+                <img
+                    [src]="certificadoActual.src"
+                    [alt]="certificadoActual.alt"
+                    class="certificado-imagen">
 
-            <span class="certificacion-estado">
-                {{ textos.proximamente }}
-            </span>
+                <!-- URL clickeable dentro de la imagen (solo si el certificado la tiene) -->
+                @if (certificadoActual.verificarUrl) {
+                    <a
+                        class="certificado-enlace"
+                        [href]="certificadoActual.verificarUrl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title="Verificar en Credly"
+                        aria-label="Verificar certificado en Credly"></a>
+                }
+
+            </div>
 
         </div>
-
-    </article>
-
-</div>
-
-   <!-- VISOR DEL CERTIFICADO -->
-
-<div
-    class="certificado-modal"
-    [class.activo]="certificadoAbierto"
-    (click)="cerrarCertificado()">
-
-    <div
-        class="certificado-modal-contenido"
-        (click)="$event.stopPropagation()">
-
-        <button
-            type="button"
-            class="certificado-cerrar"
-            (click)="cerrarCertificado()"
-            aria-label="Cerrar certificado">
-
-            &times;
-
-        </button>
-
-        <img
-            src="/certificados/certificado-utn.png"
-            alt="Certificado UTN"
-            class="certificado-imagen">
 
     </div>
 
-</div>
+</section>

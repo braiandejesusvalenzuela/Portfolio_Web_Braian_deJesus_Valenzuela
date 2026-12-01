@@ -907,3 +907,58 @@
     }
 }
  
+/* =====================================================================
+   PEGAR AL FINAL DE certificaciones.css (después de todo lo anterior)
+===================================================================== */
+
+
+/* ---------- 3 TARJETAS: IBM · IBM · UTN ---------- */
+
+/* desktop: las tres en una fila, la UTN en tercer lugar a la derecha */
+@media (min-width: 992px) {
+
+    .certificaciones-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    /* títulos alineados aunque uno ocupe 2 líneas */
+    .certificacion-contenido h4 {
+        min-height: 2.8em;
+    }
+}
+
+/* tablet y celular: la UTN queda en tercer lugar y ocupa todo el ancho */
+@media (max-width: 991px) {
+
+    .certificaciones-grid .certificacion-card:nth-child(3) {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* ---------- URL CLICKEABLE DENTRO DEL CERTIFICADO ----------
+   Medidas en % de la imagen: se ajusta sola en cualquier pantalla. */
+
+.certificado-enlace {
+    position: absolute;
+    z-index: 5;
+
+    left: 19.1%;
+    top: 85.8%;
+    width: 46.6%;
+    height: 4%;
+
+    border-radius: 6px;
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        box-shadow .2s ease;
+}
+
+.certificado-enlace:hover,
+.certificado-enlace:focus-visible {
+    background: rgba(14, 165, 233, .14);
+    box-shadow: 0 0 0 2px rgba(14, 165, 233, .6);
+    outline: none;
+}
