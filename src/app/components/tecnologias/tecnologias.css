@@ -1198,3 +1198,48 @@
         flex-shrink: 0;
     }
 }
+
+.tecnologias .tecnologia-item img[alt="JCL"],
+.tecnologias .tecnologia-item img[alt="REXX"],
+.tecnologias .tecnologia-item img[alt="z/OS"],
+.tecnologias .tecnologia-item img[alt="Zowe CLI"],
+.tecnologias .tecnologia-item img[alt="USS"],
+.tecnologias .tecnologia-item img[alt="IBM Z Open Editor"] {
+    width: auto;
+    height: var(--ico);
+    max-width: var(--ico);
+}
+
+/* ProjectLibre: logo ancho a tamaño real */
+.tecnologias .tecnologia-card .tecnologia-item img[alt="ProjectLibre"],
+.tecnologias .tecnologia-card .tecnologia-item img[src*="projectlibre" i] {
+    width: 110px;        /* ← único valor a tocar en escritorio */
+    height: auto;
+    max-width: none;
+    transform: none;
+}
+
+@media (max-width: 768px) {
+
+    .tecnologias .tecnologia-card .tecnologia-item img[alt="ProjectLibre" i],
+    .tecnologias .tecnologia-card .tecnologia-item img[src*="projectlibre" i],
+    .tecnologias .tecnologia-card .tecnologia-item:hover img[alt="ProjectLibre" i],
+    .tecnologias .tecnologia-card .tecnologia-item:hover img[src*="projectlibre" i] {
+        width: 88px;     /* ← único valor a tocar en mobile */
+        height: auto;
+        transform: none;
+    }
+}
+
+/* ProjectLibre: sin fondo, cambia de versión según el tema */
+.tecnologias .tecnologia-item img[alt="ProjectLibre"] {
+    background: none;
+    padding: 0;
+    border-radius: 0;
+    filter: none;
+}
+
+/* Tema oscuro: "Libre" en blanco */
+:root:not([data-theme="light"]) .tecnologias .tecnologia-item img[alt="ProjectLibre"] {
+    content: url("/icons/technologies/projectlibre-dark.svg");
+}

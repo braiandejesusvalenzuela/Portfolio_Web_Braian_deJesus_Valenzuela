@@ -324,10 +324,10 @@ export class LanguageService {
         titulo: 'Sobre mí',
 
         parrafo1:
-          'Mi camino en el mundo de la tecnología comenzó cuando decidí estudiar una carrera de nivel Superior en la Tecnicatura en Análisis de Sistemas (IFTS 21). Acepté el <strong>compromiso</strong> sin imaginar que terminaría descubriendo una profesión que <strong>realmente me apasiona</strong>.',
+          'Mi camino en el mundo de la tecnología comenzó cuando decidí estudiar la carrera de nivel Superior en la Tecnicatura en Análisis de Sistemas (IFTS 21). Acepté el <strong>compromiso</strong> sin imaginar que terminaría descubriendo una profesión que <strong>realmente me apasiona</strong>.',
 
         parrafo2:
-          'Desde entonces, disfruto del <strong>aprendizaje continuo</strong> de nuevas herramientas. Me motiva afrontar <strong>desafíos complejos</strong> que me impulsen a <strong>resolver problemas</strong>, dar lo mejor de mí y seguir potenciando mi <strong>perfil IT</strong>.',
+          'Desde entonces, disfruto del <strong>aprendizaje continuo</strong> de nuevas herramientas, tanto en desarrollo web como en entornos empresariales de gran escala. Me motiva afrontar <strong>desafíos complejos</strong> que me impulsen a <strong>resolver problemas</strong>, dar lo mejor de mí y seguir potenciando mi <strong>perfil IT</strong>.',
 
         parrafo3:
           'Fuera del entorno de desarrollo, aplico la misma <strong>disciplina</strong> en la música, ejecutando diferentes instrumentos, y optimizando mi capacidad de <strong>trabajo en equipo</strong> y <strong>foco bajo presión</strong> a través del deporte. También participo en las actividades de mi comunidad religiosa. Considero que la <strong>responsabilidad</strong>, la <strong>honestidad</strong> y la <strong>resiliencia</strong> son los pilares fundamentales tanto en mi vida personal como en el <strong>ámbito profesional</strong>.'
@@ -546,7 +546,7 @@ export class LanguageService {
           'My journey in the world of technology began when I decided to pursue a higher education program in Systems Analysis (IFTS 21). I took on the <strong>challenge</strong> without imagining that I would end up discovering a profession I am <strong>truly passionate about</strong>.',
 
         parrafo2:
-          'Since then, I have enjoyed <strong>continuously learning</strong> new tools. I am motivated by tackling <strong>complex challenges</strong> that drive me to <strong>solve problems</strong>, give my best, and further enhance my <strong>IT profile</strong>.',
+          'Since then, I have enjoyed <strong>continuously learning</strong> new tools, both in web development and in large-scale enterprise environments. I am motivated by tackling <strong>complex challenges</strong> that drive me to <strong>solve problems</strong>, give my best, and further enhance my <strong>IT profile</strong>.',
 
         parrafo3:
           'Outside the development environment, I apply the same <strong>discipline</strong> to music playing various instruments and hone my <strong>teamwork skills</strong> and ability to <strong>focus under pressure</strong> through sports. I also participate in activities within my religious community. I consider <strong>responsibility</strong>, <strong>honesty</strong>, and <strong>resilience</strong> to be the fundamental pillars of both my personal and <strong>professional life</strong>.'
