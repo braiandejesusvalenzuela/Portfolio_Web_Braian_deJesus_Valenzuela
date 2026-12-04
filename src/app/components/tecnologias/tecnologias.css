@@ -1243,3 +1243,99 @@
 :root:not([data-theme="light"]) .tecnologias .tecnologia-item img[alt="ProjectLibre"] {
     content: url("/icons/technologies/projectlibre-dark.svg");
 }
+
+/* =====================================================================
+   PEGAR AL FINAL DE tecnologias.css (después de todo lo anterior)
+===================================================================== */
+
+
+/* ---------- 1) SISTEMAS EMPRESARIALES: cápsulas separadas lo mínimo ----------
+   COBOL · IBM Z · z/OS · JCL · REXX · USS
+   Separación entre cápsulas: cambiá el valor de gap (px). */
+
+.tecnologias .tecnologias-grid .tecnologia-card:nth-child(3) .tecnologia-lista {
+    gap: 6px;
+}
+
+/* logo de IBM Z: ancho según su dibujo (es más ancho que alto) */
+.tecnologias .tecnologia-item img[alt="IBM Z"] {
+    width: auto;
+    height: var(--ico);
+    max-width: calc(var(--ico) * 1.8);
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+
+    .tecnologias .tecnologias-grid .tecnologia-card:nth-child(3) .tecnologia-lista {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 4px;
+    }
+
+    /* cada cápsula mide justo lo que ocupa su ícono + texto */
+    .tecnologias .tecnologias-grid .tecnologia-card:nth-child(3) .tecnologia-lista .tecnologia-item {
+        display: inline-flex;
+        width: fit-content;
+        flex: 0 0 auto;
+        padding-right: 8px;
+    }
+}
+
+
+/* ---------- 2) PROJECTLIBRE: ícono a color (SVG) en ambos temas ----------
+   El archivo projectlibre.svg nuevo ya funciona en tema claro y oscuro.
+   Esta regla anula el cambio por projectlibre-dark.svg que tenías al final
+   del archivo (era lo que se veía oscuro). */
+
+:root:not([data-theme="light"]) .tecnologias .tecnologia-item img[alt="ProjectLibre"] {
+    content: normal !important;
+}
+
+.tecnologias .tecnologia-item img[alt="ProjectLibre"] {
+    filter: none;
+}
+
+
+/* ---------- 3) RESPONSIVE: el texto SIEMPRE dentro de su cápsula ----------
+   Si un nombre no entra en una línea, baja a la siguiente dentro de la
+   cápsula en vez de salirse. */
+
+@media (max-width: 768px) {
+
+    .tecnologias .tecnologias-grid .tecnologia-card .tecnologia-lista .tecnologia-item {
+        max-width: 100%;
+        min-width: 0;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .tecnologias .tecnologia-item span {
+        min-width: 0;
+    }
+
+    /* ProjectLibre: el logo se achica lo necesario para que el texto entre */
+    .tecnologias .tecnologia-card .tecnologia-item img[alt="ProjectLibre" i],
+    .tecnologias .tecnologia-card .tecnologia-item img[src*="projectlibre" i],
+    .tecnologias .tecnologia-card .tecnologia-item:hover img[alt="ProjectLibre" i],
+    .tecnologias .tecnologia-card .tecnologia-item:hover img[src*="projectlibre" i] {
+        width: 80px;          /* ← tamaño del logo en celular */
+        max-width: 100%;
+        min-width: 0;
+        flex-shrink: 1;
+        height: auto;
+        transform: none;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .tecnologias .tecnologia-card .tecnologia-item img[alt="ProjectLibre" i],
+    .tecnologias .tecnologia-card .tecnologia-item img[src*="projectlibre" i],
+    .tecnologias .tecnologia-card .tecnologia-item:hover img[alt="ProjectLibre" i],
+    .tecnologias .tecnologia-card .tecnologia-item:hover img[src*="projectlibre" i] {
+        width: 62px;          /* ← tamaño del logo en celulares angostos */
+    }
+}
