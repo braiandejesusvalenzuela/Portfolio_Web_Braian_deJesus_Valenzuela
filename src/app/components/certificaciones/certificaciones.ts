@@ -2,7 +2,7 @@ import { Component, HostListener } from '@angular/core';
 
 import { LanguageService } from '../../services/language';
 
-type CertificadoId = 'utn' | 'ibm';
+type CertificadoId = 'utn' | 'ibm' | 'ibmAdvanced';
 
 interface CertificadoVisor {
   src: string;
@@ -31,6 +31,11 @@ export class Certificaciones {
       src: '/certificados/certificado-ibm-zxplore.png',
       alt: 'Certificado IBM Z Xplore - Concepts',
       verificarUrl: 'https://www.credly.com/badges/2a1bb7ac-571f-40e8-ad04-8499eb12996e'
+    },
+    ibmAdvanced: {
+      src: '/certificados/certificado-ibm-advanced.png',
+      alt: 'Certificado IBM Z Xplore - Advanced',
+      verificarUrl: 'https://www.credly.com/badges/71099f1e-0928-4197-bae7-87006d18a9e4'
     }
   };
 
@@ -42,7 +47,6 @@ export class Certificaciones {
 
   // ==========================
   // DESCRIPCIONES DE IBM (ES / EN)
-  // viven acá, así no hace falta tocar language.ts
   // ==========================
 
   get descripciones() {
@@ -56,8 +60,8 @@ export class Certificaciones {
         : 'Official certification issued by IBM after completing hands-on labs in a z/OS Mainframe environment, Data Set administration, JCL, USS scripting, REXX, Python/ZOAU and Zowe CLI.',
 
       advanced: esEspanol
-        ? 'Actualmente completando los desafíos prácticos avanzados de programación en COBOL, consultas SQL en Db2 y procesamiento transaccional en z/OS.'
-        : 'Currently completing advanced hands-on challenges in COBOL programming, Db2 SQL queries and transactional processing on z/OS.'
+        ? 'Certificación oficial emitida por IBM tras completar los desafíos prácticos avanzados de programación en COBOL, consultas SQL en Db2 y procesamiento transaccional en z/OS.'
+        : 'Official certification issued by IBM after completing advanced hands-on challenges in COBOL programming, Db2 SQL queries and transactional processing on z/OS.'
 
     };
 

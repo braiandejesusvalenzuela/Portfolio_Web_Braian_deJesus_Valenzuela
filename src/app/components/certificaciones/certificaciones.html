@@ -60,10 +60,10 @@
 
 
             <!-- 2 · IBM Z XPLORE - ADVANCED -->
-            <article class="certificacion-card certificacion-futura">
+            <article class="certificacion-card">
 
                 <span class="certificacion-etiqueta">
-                    {{ textos.preparacion }}
+                    {{ textos.obtenida }}
                 </span>
 
                 <div class="certificacion-contenido">
@@ -72,11 +72,16 @@
 
                     <h4>IBM Z Xplore - Advanced</h4>
 
-                    <p>{{ textos.ibmAdvancedDescripcion }}</p>
+                    <p>{{ descripciones.advanced }}</p>
 
-                    <span class="certificacion-estado">
-                        {{ textos.proximamente }}
-                    </span>
+                    <button
+                        type="button"
+                        class="certificacion-btn"
+                        (click)="abrirCertificado('ibmAdvanced')">
+
+                        {{ textos.verCertificado }}
+
+                    </button>
 
                 </div>
 

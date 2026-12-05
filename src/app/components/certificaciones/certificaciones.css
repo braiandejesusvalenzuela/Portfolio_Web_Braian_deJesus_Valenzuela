@@ -962,3 +962,123 @@
     box-shadow: 0 0 0 2px rgba(14, 165, 233, .6);
     outline: none;
 }
+
+/* =====================================================================
+   PEGAR AL FINAL DE certificaciones.css (después de todo lo anterior)
+   Botones "Ver certificado": sin movimiento, más grandes y fáciles de clickear
+===================================================================== */
+
+.certificaciones .certificacion-btn {
+    width: 150px;
+    height: 40px;
+    cursor: pointer;
+
+    transition:
+        filter .2s ease,
+        box-shadow .2s ease;
+}
+
+/* hover suave: solo se aclara un poco; el botón NO se mueve */
+.certificaciones .certificacion-btn:hover,
+.certificaciones .certificacion-btn:focus-visible {
+    transform: none;
+    filter: brightness(1.08);
+    border-color: rgba(255, 255, 255, .35);
+
+    box-shadow:
+        0 6px 16px rgba(14, 165, 233, .28),
+        inset 0 1px 0 rgba(255, 255, 255, .3);
+}
+
+.certificaciones .certificacion-btn:active {
+    transform: none;
+    filter: brightness(.96);
+}
+
+/* sin destello que cruza ni ícono que crece */
+.certificaciones .certificacion-btn::after {
+    display: none;
+}
+
+.certificaciones .certificacion-btn:hover::before {
+    transform: none;
+}
+
+/* la tarjeta tampoco sube al pasar el mouse (si subía, el botón se movía
+   justo cuando ibas a hacer clic) */
+.certificaciones .certificacion-card:hover {
+    transform: none;
+}
+
+@media (max-width: 768px) {
+
+    .certificaciones .certificacion-btn {
+        width: 140px;
+        height: 40px;
+    }
+}
+
+/* =====================================================================
+   PEGAR AL FINAL DE certificaciones.css (después de todo lo anterior)
+   Reemplaza el bloque "botones-nuevos" si ya lo habías pegado.
+
+   Botones "Ver certificado": grandes, sin movimiento y sin brillo
+   alrededor, para que sea fácil hacer clic.
+===================================================================== */
+
+/* ---------- Botón: ancho completo de la tarjeta, más alto ---------- */
+.certificaciones .certificacion-btn {
+    width: 100%;
+    max-width: none;
+    height: 44px;
+    cursor: pointer;
+}
+
+/* ---------- Mismo aspecto en TODOS los estados: no se mueve, no brilla ---------- */
+.certificaciones .certificacion-btn,
+.certificaciones .certificacion-btn:hover,
+.certificaciones .certificacion-btn:focus,
+.certificaciones .certificacion-btn:focus-visible,
+.certificaciones .certificacion-btn:active {
+    transform: none !important;
+    outline: none;
+    box-shadow: 0 3px 10px rgba(14, 165, 233, .18) !important;
+}
+
+/* único cambio al pasar el mouse: se aclara un poco por dentro */
+.certificaciones .certificacion-btn {
+    transition: filter .15s ease;
+}
+
+.certificaciones .certificacion-btn:hover,
+.certificaciones .certificacion-btn:focus-visible {
+    filter: brightness(1.1);
+}
+
+.certificaciones .certificacion-btn:active {
+    filter: brightness(.95);
+}
+
+/* sin destello que cruza ni ícono que crece */
+.certificaciones .certificacion-btn::after {
+    display: none !important;
+}
+
+.certificaciones .certificacion-btn::before,
+.certificaciones .certificacion-btn:hover::before {
+    transform: none !important;
+}
+
+/* la tarjeta tampoco se mueve al pasar el mouse */
+.certificaciones .certificacion-card,
+.certificaciones .certificacion-card:hover {
+    transform: none !important;
+}
+
+@media (max-width: 768px) {
+
+    .certificaciones .certificacion-btn {
+        width: 100%;
+        height: 44px;
+    }
+}
