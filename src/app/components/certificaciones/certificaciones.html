@@ -30,6 +30,36 @@
 
         <div class="certificaciones-grid">
 
+
+  <!-- 2 · IBM Z XPLORE - ADVANCED -->
+            <article class="certificacion-card">
+
+                <span class="certificacion-etiqueta">
+                    {{ textos.obtenida }}
+                </span>
+
+                <div class="certificacion-contenido">
+
+                    <h3>IBM</h3>
+
+                    <h4>IBM Z Xplore - Advanced</h4>
+
+                    <p>{{ descripciones.advanced }}</p>
+
+                    <button
+                        type="button"
+                        class="certificacion-btn"
+                        (click)="abrirCertificado('ibmAdvanced')">
+
+                        {{ textos.verCertificado }}
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
             <!-- 1 · IBM Z XPLORE - CONCEPTS -->
             <article class="certificacion-card">
 
@@ -59,33 +89,7 @@
             </article>
 
 
-            <!-- 2 · IBM Z XPLORE - ADVANCED -->
-            <article class="certificacion-card">
-
-                <span class="certificacion-etiqueta">
-                    {{ textos.obtenida }}
-                </span>
-
-                <div class="certificacion-contenido">
-
-                    <h3>IBM</h3>
-
-                    <h4>IBM Z Xplore - Advanced</h4>
-
-                    <p>{{ descripciones.advanced }}</p>
-
-                    <button
-                        type="button"
-                        class="certificacion-btn"
-                        (click)="abrirCertificado('ibmAdvanced')">
-
-                        {{ textos.verCertificado }}
-
-                    </button>
-
-                </div>
-
-            </article>
+          
 
 
             <!-- 3 · UTN OFFICE BÁSICO -->
@@ -145,11 +149,15 @@
                     [alt]="certificadoActual.alt"
                     class="certificado-imagen">
 
-                <!-- URL clickeable dentro de la imagen (solo si el certificado la tiene) -->
-                @if (certificadoActual.verificarUrl) {
+                <!-- URL clickeable dentro de la imagen (cada certificado tiene su propia posición) -->
+                @if (certificadoActual.verificarUrl && certificadoActual.enlace) {
                     <a
                         class="certificado-enlace"
                         [href]="certificadoActual.verificarUrl"
+                        [style.left.%]="certificadoActual.enlace.left"
+                        [style.top.%]="certificadoActual.enlace.top"
+                        [style.width.%]="certificadoActual.enlace.width"
+                        [style.height.%]="certificadoActual.enlace.height"
                         target="_blank"
                         rel="noopener noreferrer"
                         title="Verificar en Credly"
