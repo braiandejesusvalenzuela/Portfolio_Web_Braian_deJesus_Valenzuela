@@ -1082,3 +1082,14 @@
         height: 44px;
     }
 }
+
+/* =====================================================================
+   PEGAR AL FINAL DE certificaciones.css
+   Negritas dentro de la descripción de cada tarjeta
+   (el texto entra con [innerHTML], por eso se necesita ::ng-deep)
+===================================================================== */
+
+.certificacion-contenido p ::ng-deep strong {
+    font-weight: 700;
+    color: var(--color-text);
+}

@@ -30,8 +30,7 @@
 
         <div class="certificaciones-grid">
 
-
-  <!-- 2 · IBM Z XPLORE - ADVANCED -->
+            <!-- 2 · IBM Z XPLORE - ADVANCED -->
             <article class="certificacion-card">
 
                 <span class="certificacion-etiqueta">
@@ -44,7 +43,7 @@
 
                     <h4>IBM Z Xplore - Advanced</h4>
 
-                    <p>{{ descripciones.advanced }}</p>
+                    <p [innerHTML]="descripciones.advanced"></p>
 
                     <button
                         type="button"
@@ -73,7 +72,7 @@
 
                     <h4>IBM Z Xplore - Concepts</h4>
 
-                    <p>{{ descripciones.concepts }}</p>
+                    <p [innerHTML]="descripciones.concepts"></p>
 
                     <button
                         type="button"
@@ -89,7 +88,6 @@
             </article>
 
 
-          
 
 
             <!-- 3 · UTN OFFICE BÁSICO -->
@@ -105,7 +103,7 @@
 
                     <h4>{{ textos.office }}</h4>
 
-                    <p>{{ textos.officeDescripcion }}</p>
+                    <p [innerHTML]="descripciones.office"></p>
 
                     <button
                         type="button"

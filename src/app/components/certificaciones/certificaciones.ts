@@ -66,13 +66,20 @@ export class Certificaciones {
 
     return {
 
+      // IBM Z Xplore - Concepts
       concepts: esEspanol
-        ? 'Certificación oficial emitida por IBM tras completar los laboratorios prácticos fundamentales en entornos Mainframe IBM Z / z/OS. Valida el dominio en administración de Data Sets, ejecución de procesos batch con JCL, scripting en UNIX System Services (USS) con Bash y REXX, y automatización mediante Python y ZOAU.'
-        : 'Official certification issued by IBM upon completing fundamental hands-on labs in IBM Z / z/OS Mainframe environments. Validates proficiency in Data Set administration, batch processing with JCL, UNIX System Services (USS) scripting with Bash and REXX, and automation using Python and ZOAU.',
+        ? 'Certificación oficial emitida por <strong>IBM</strong> tras completar los laboratorios prácticos en entorno <strong>Mainframe IBM Z / z/OS</strong>, administración de <strong>Data Sets</strong>, procesamiento <strong>batch</strong> con <strong>JCL</strong>, scripting en <strong>UNIX System Services (USS)</strong> con <strong>Bash</strong>, <strong>REXX</strong>, <strong>Python</strong>/<strong>ZOAU</strong> y <strong>Zowe CLI</strong>.'
+        : 'Official certification issued by <strong>IBM</strong> after completing hands-on labs in a <strong>Mainframe IBM Z / z/OS</strong> environment, <strong>Data Sets</strong> administration, <strong>batch</strong> processing with <strong>JCL</strong>, scripting in <strong>UNIX System Services (USS)</strong> with <strong>Bash</strong>, <strong>REXX</strong>, <strong>Python</strong>/<strong>ZOAU</strong> and <strong>Zowe CLI</strong>.',
 
+      // IBM Z Xplore - Advanced
       advanced: esEspanol
-        ? 'Certificación oficial emitida por IBM tras completar desafíos prácticos avanzados en entornos Mainframe z/OS. Valida habilidades en desarrollo y depuración de código en COBOL, REXX y JCL, gestión de archivos VSAM, administración de bases de datos Db2 y automatización mediante Zowe.'
-        : 'Official certification issued by IBM upon completing advanced hands-on challenges in z/OS Mainframe environments. Validates skills in coding and debugging COBOL, REXX, and JCL, VSAM file management, Db2 database administration, and Zowe automation.'
+        ? 'Certificación oficial emitida por <strong>IBM</strong> tras completar los desafíos prácticos avanzados en <strong>Mainframe z/OS</strong>: programación en <strong>COBOL</strong>, consultas <strong>SQL</strong> en <strong>Db2</strong>, procesamiento transaccional y uso de <strong>REXX</strong>, <strong>JCL</strong>, <strong>VSAM</strong> y <strong>Zowe</strong>.'
+        : 'Official certification issued by <strong>IBM</strong> after completing advanced hands-on challenges on <strong>Mainframe z/OS</strong>: <strong>COBOL</strong> programming, <strong>Db2</strong> <strong>SQL</strong> queries, transactional processing, and the use of <strong>REXX</strong>, <strong>JCL</strong>, <strong>VSAM</strong> and <strong>Zowe</strong>.',
+
+      // UTN - Office básico
+      office: esEspanol
+        ? 'Certificación obtenida mediante formación en herramientas básicas de <strong>Microsoft Office</strong>.'
+        : 'Certification obtained through training in basic <strong>Microsoft Office</strong> tools.'
 
     };
 
