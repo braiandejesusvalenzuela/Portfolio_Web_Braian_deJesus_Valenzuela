@@ -67,12 +67,12 @@ export class Certificaciones {
     return {
 
       concepts: esEspanol
-        ? 'Certificación oficial emitida por IBM tras completar los laboratorios prácticos en entorno Mainframe z/OS, administración de Data Sets, JCL, scripting en USS, REXX, Python/ZOAU y Zowe CLI.'
-        : 'Official certification issued by IBM after completing hands-on labs in a z/OS Mainframe environment, Data Set administration, JCL, USS scripting, REXX, Python/ZOAU and Zowe CLI.',
+        ? 'Certificación oficial emitida por IBM tras completar los laboratorios prácticos fundamentales en entornos Mainframe IBM Z / z/OS. Valida el dominio en administración de Data Sets, ejecución de procesos batch con JCL, scripting en UNIX System Services (USS) con Bash y REXX, y automatización mediante Python y ZOAU.'
+        : 'Official certification issued by IBM upon completing fundamental hands-on labs in IBM Z / z/OS Mainframe environments. Validates proficiency in Data Set administration, batch processing with JCL, UNIX System Services (USS) scripting with Bash and REXX, and automation using Python and ZOAU.',
 
       advanced: esEspanol
-        ? 'Certificación oficial emitida por IBM tras completar desafíos prácticos avanzados en z/OS: desarrollo y depuración en COBOL (JSON/HTML), gestión de archivos VSAM con IDCAMS, automatización en USS y Zowe CLI.'
-        : 'Official certification issued by IBM upon completing advanced hands-on z/OS challenges: COBOL development & debugging (JSON/HTML), VSAM data management with IDCAMS, USS scripting, and Zowe CLI automation.'
+        ? 'Certificación oficial emitida por IBM tras completar desafíos prácticos avanzados en entornos Mainframe z/OS. Valida habilidades en desarrollo y depuración de código en COBOL, REXX y JCL, gestión de archivos VSAM, administración de bases de datos Db2 y automatización mediante Zowe.'
+        : 'Official certification issued by IBM upon completing advanced hands-on challenges in z/OS Mainframe environments. Validates skills in coding and debugging COBOL, REXX, and JCL, VSAM file management, Db2 database administration, and Zowe automation.'
 
     };
 
